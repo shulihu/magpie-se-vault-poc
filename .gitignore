@@ -1,0 +1,4 @@
+dist/
+libse_darwin.a
+*.o
+.DS_Store
